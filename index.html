@@ -6,7 +6,31 @@
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "purple-100": "hsl(254, 88%, 90%)",
+            "purple-500": "hsl(256, 67%, 59%)",
+            "yellow-100": "hsl(31, 66%, 93%)",
+            "yellow-500": "hsl(39, 100%, 71%)",
+            "white": "hsl(0, 0%, 100%)",
+            "black": "hsl(0, 0%, 7%)",
+          },
+          fontFamily: {
+            DMSans: ["DM Sans","sans-serif"],
+          }
+        }
+      }
+    }
+  </script>
   
   <title>Alphakeem Adroit | Bento grid</title>
 
@@ -14,12 +38,12 @@
 </head>
 <body>
 
-  <main>
+  <main class="bg-gray-100 grid grid-cols-1 md:grid-cols-2 gap-4">
     <section>
-      <div>
-        <div>
-          <div>
-            <h1>Social Media 10x Faster with AI</h1>
+      <div class="grid grid-cols-1 md:grid-cols-2">
+        <div class="grid grid-cols-1">
+          <div class="bg-purple-500 p-10 text-white">
+            <h1 class="text-[25px] font- font-extrabold">Social Media <span class="text-yellow-500">10x</span> Faster with AI</h1>
 
             <figure>
               <img src="./assets/images/illustration-five-stars.webp" alt="Five Starts Review">
@@ -28,8 +52,8 @@
             </figure>
           </div>
 
-          <div>
-            <div>
+          <div class="">
+            <div class="bg-white">
               <figure>
                 <img src="./assets/images/illustration-multiple-platforms.webp" alt="Manage multiple accounts">
               </figure>
@@ -37,7 +61,7 @@
               <p>Manage multiple accounts and platforms.</p>
             </div>
 
-            <div>
+            <div class="bg-yellow-500">
               <p>Maintain a consistent posting schedule.</p>
 
               <figure>
@@ -47,7 +71,7 @@
           </div>
         </div>
 
-        <div>
+        <div class="bg-purple-100">
           <h2>Schedule to social media.</h2>
 
           <figure>
@@ -58,8 +82,8 @@
         </div>
       </div>
 
-      <div>
-        <div>
+      <div class="">
+        <div class="bg-white">
           <h1>>56%</h1>
           <p>faster audience growth</p>
           <figure>
@@ -67,7 +91,7 @@
           </figure>
         </div>
 
-        <div>
+        <div class="bg-purple-500">
           <figure>
             <img src="./assets/images/illustration-grow-followers.webp" alt="Grow Followers">
           </figure>
@@ -78,14 +102,14 @@
     </section>
 
     <section>
-      <div>
-        <h2>Create and schedule content <span>quicker.</span></h1>
+      <div class="bg-yellow-100">
+        <h2 class="">Create and schedule content <span>quicker.</span></h1>
         <figure>
           <img src="./assets/images/illustration-create-post.webp" alt="Create post">
         </figure>
       </div>
 
-      <div>
+      <div class="bg-yellow-500">
         <h2>Write your content using AI.</h1>
         <figure>
           <img src="./assets/images/illustration-ai-content.webp" alt="Create post">
@@ -93,6 +117,6 @@
       </div>
     </section>
   </main>
-  
+
 </body>
 </html>
